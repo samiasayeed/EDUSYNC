@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduSync Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Top Banner -->
+    <div class="flex justify-between items-center bg-[#5B4FE9] p-8 rounded-b-3xl">
+      <div class="text-white">
+        <h1 class="text-4xl font-bold leading-tight">Your Campus<br />Life, <span class="text-white">Simplified</span></h1>
+        <p class="text-lg mt-2">All-in-one platform for your educational needs</p>
+      </div>
+      <img src="./images/dashboard-hero.png" alt="Dashboard Hero" class="w-[300px] h-auto rounded-lg" />
+    </div>
+
+    <!-- Dashboard Controls -->
+    <div class="flex items-center justify-between px-8 mt-6">
+      <div class="flex gap-4">
+        
+        </div>
+      </div>
+      <div class="flex items-center justify-between px-8 mt-6">
+        <button class="bg-blue-500 text-white px-5 py-2 rounded-full text-sm">Services</button>
+        <button class="bg-blue-400 text-white px-5 py-2 rounded-full text-sm">Settings</button>
+        <button class="bg-red-500 text-white px-5 py-2 rounded-full text-sm">Log Out</button>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="flex px-8 mt-6">
+
+      <!-- Sidebar -->
+      <aside class="w-1/5 pr-6">
+        <div class="bg-white rounded-lg shadow p-4 space-y-4">
+          <div>
+            <h2 class="font-bold mb-2">Favorites</h2>
+            <ul class="text-sm space-y-1 text-gray-600">
+              <li>SERVICES</li>
+              <li>Settings</li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="font-bold mb-2">Dashboards</h2>
+            <ul class="text-sm space-y-1 text-gray-600">
+              <li>• Last reservations</li>
+              <li>• Past orders</li>
+              <li></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="font-bold mb-2">Pages</h2>
+            <ul class="text-sm space-y-1 text-gray-600">
+              <li>• User Profile</li>
+              <li>• Documents</li>
+              <li>• Followers</li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="font-bold mb-2">Account</h2>
+            <ul class="text-sm space-y-1 text-gray-600">
+              <li> Profile</li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="font-bold mb-2">Social</h2>
+            <ul class="text-sm space-y-1 text-gray-600">
+              
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Orders Table -->
+      <main class="flex-1 pr-6">
+        <div class="bg-white rounded-lg shadow p-6">
+          <h3 class="font-semibold text-lg mb-4">Your Orders</h3>
+          <table class="w-full text-sm text-left">
+            <thead class="text-gray-500 border-b">
+              <tr>
+                <th class="py-2">SERVICES</th>
+                <th class="py-2">Date</th>
+                <th class="py-2">Amount</th>
+                <th class="py-2">Status</th>
+              </tr>
+            </thead>
+            <tbody class="text-gray-700">
+              <tr class="border-b">
+                <td class="py-3">Rental Services</td>
+                <td>Jan 29, 2025</td>
+                <td>$942.20</td>
+                <td><span class="text-blue-500">In Progress</span></td>
+              </tr>
+              <tr class="border-b">
+                <td class="py-3">Accomodation</td>
+                <td>Mar 11, 2025</td>
+                <td>$881.00</td>
+                <td><span class="text-green-500">Complete</span></td>
+              </tr>
+              <tr class="border-b">
+                <td class="py-3">Second Hand Products</td>
+                <td>Nov 10, 2025</td>
+                <td>$410.00</td>
+                <td><span class="text-amber-500">Approved</span></td>
+                
+              </tr>
+              <tr class="border-b">
+                <td class="py-3">Lost Report</td>
+                <td>Dec 25, 2025</td>
+                <td>$935.00</td>
+                <td><span class="text-yellow-500">Pending</span></td>
+              </tr>
+        
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Graph Placeholder -->
+        <div class="bg-white mt-6 rounded-lg shadow p-6">
+          <h3 class="font-semibold mb-4">Notifications</h3>
+          <div class="w-full h-48 bg-gray-100 rounded-lg flex items-center justify-center text-gray-400 text-sm">
+            <ul class="space-y-1 text-gray-600">
+              <li>new shoes available </li>
+              <li>New user registered.</li>
+              <li>Your bid has an answer</li>
+              <li>Accomodation reservation detalis.</li>
+            </ul>
+          </div>
+        </div>
+      </main>
+        <div class="bg-white mt-6 rounded-lg shadow p-6">
+          <h3 class="font-semibold mb-4">Chat</h3>
+          <div class="w-full h-48 bg-gray-100 rounded-lg flex items-center justify-center text-gray-400 text-sm">
+
+            <ul class="space-y-1 text-gray-600">
+              <li>ACCOMODATION 💬 Natai Craig</li>
+              <li>RENTAL💬 Drew Cano</li>
+              <li>SECOND HAND 💬 Andi Lane</li>
+            </ul>
+          </div>
+        </div>
+      </main>
+
+      
+
+  </body>
+</html>
